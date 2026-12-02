@@ -549,7 +549,7 @@ public class Player implements CommandSender {
 
     @Override
     public void setOp(boolean value) {
-        /*if (value == this.isOp()) {
+        if (value == this.isOp()) {
             return;
         }
 
@@ -559,8 +559,8 @@ public class Player implements CommandSender {
             this.server.removeOp(this.getName());
         }
 
-        this.recalculatePermissions();*/
-        //this.sendCommandData();
+        this.recalculatePermissions();
+        this.sendCommandData();
     }
 
     @Override
